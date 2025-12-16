@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inloggen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h2>Inloggen</h2>
+        <form onsubmit="return submitForm()">
+            <label for="username">Inlognaam:</label>
+            <input type="text" id="username" required onblur="checkUsername()">
+
+            <label for="password">Wachtwoord:</label>
+            <input type="password" id="password" required oninput="checkPassword()">
+            <span id="passwordError" class="error"></span>
+
+            <button type="submit">Inloggen</button>
+            <div id="loginMessage" class="message-spacing"></div>
+        </form>
+    </div>
+
+    <div class="users-container">
+        <h3>Gebruikers</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Inlognaam</th>
+                    <th>Wachtwoord</th>
+                </tr>
+            </thead>
+            <tbody id="usersTable">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
